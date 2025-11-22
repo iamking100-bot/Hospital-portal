@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hospital Patient Portal</title>
+
+    <!-- ICONS CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1><i class="fa-solid fa-hospital"></i> Patient Portal</h1>
+      </header>
+
+      <!-- APPOINTMENT LIST -->
+      <section class="appointments-section">
+        <h2>
+          <i class="fa-solid fa-calendar-check"></i> Upcoming Appointments
+        </h2>
+        <div class="appointment-card">
+          <h3>General Checkup</h3>
+          <p><i class="fa-solid fa-user-md"></i> Dr. Adams</p>
+          <p><i class="fa-regular fa-clock"></i> Mon, 24 Nov 2025 - 10:00 AM</p>
+          <button class="btn">View Details</button>
+        </div>
+
+        <div class="appointment-card">
+          <h3>Dental Cleaning</h3>
+          <p><i class="fa-solid fa-user-md"></i> Dr. Patel</p>
+          <p><i class="fa-regular fa-clock"></i> Fri, 12 Dec 2025 - 1:30 PM</p>
+          <button class="btn">View Details</button>
+        </div>
+      </section>
+
+      <!-- PRESCRIPTIONS -->
+      <section class="prescription-section">
+        <h2>
+          <i class="fa-solid fa-prescription-bottle-medical"></i> Prescriptions
+        </h2>
+        <div class="prescription-card">
+          <h3>Amoxicillin 500mg</h3>
+          <p><i class="fa-solid fa-pills"></i> Take twice daily after meals</p>
+          <p><i class="fa-solid fa-calendar-day"></i> Issued: 10 Oct 2025</p>
+          <button class="btn">Download</button>
+        </div>
+
+        <div class="prescription-card">
+          <h3>Ibuprofen 200mg</h3>
+          <p><i class="fa-solid fa-pills"></i> Take one tablet every 6 hours</p>
+          <p><i class="fa-solid fa-calendar-day"></i> Issued: 29 Sep 2025</p>
+          <button class="btn">Download</button>
+        </div>
+      </section>
+
+      <!-- MEDICAL HISTORY -->
+      <section class="history-section">
+        <h2><i class="fa-solid fa-file-medical"></i> Medical History</h2>
+        <ul class="history-list">
+          <li>
+            <i class="fa-solid fa-notes-medical"></i>
+            Diagnosed with seasonal allergies (2023)
+          </li>
+          <li>
+            <i class="fa-solid fa-notes-medical"></i>
+            Completed malaria treatment (2024)
+          </li>
+          <li>
+            <i class="fa-solid fa-notes-medical"></i>
+            Blood test & physical exam (June 2025)
+          </li>
+        </ul>
+      </section>
+    </div>
+  </body>
+</html>
